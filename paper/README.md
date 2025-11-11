@@ -2,7 +2,7 @@
 
 This project focuses on collecting and analyzing comments from Reddit and YouTube to build a regional classification system that can identify whether a comment is likely from Chinese, Indian, or Japanese users based on linguistic patterns and content.
 
-## 🎯 Project Overview
+##  Project Overview
 
 The goal is to create a machine learning dataset and classification system that can:
 - Collect comments from Reddit and YouTube platforms
@@ -10,7 +10,7 @@ The goal is to create a machine learning dataset and classification system that 
 - Clean and preprocess text data for ML training
 - Build classification models for regional identification
 
-## 📊 Dataset Collection
+##  Dataset Collection
 
 ### Sources
 1. **Reddit Comments**: 
@@ -42,7 +42,7 @@ The goal is to create a machine learning dataset and classification system that 
    - 80% training, 20% testing
    - Stratified sampling to maintain class balance
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 paper/
@@ -58,7 +58,7 @@ paper/
 └── README.md                    # This documentation
 ```
 
-## 🔧 Technical Implementation
+## Technical Implementation
 
 ### Libraries Used
 - `praw`: Reddit API wrapper
@@ -75,7 +75,7 @@ paper/
 3. **Rate Limiting**: Implemented delays and retry mechanisms
 4. **Alternative Approaches**: Attempted web scraping and yt-dlp
 
-## 📈 Data Statistics
+## Data Statistics
 
 ### Reddit Dataset
 - **Total Comments**: 5,240
@@ -88,7 +88,7 @@ paper/
 - YouTube data collection partially completed due to API limitations
 - Created multiple processed datasets for different use cases
 
-## 🚀 Usage
+## Usage
 
 ### Data Collection
 ```python
@@ -111,28 +111,28 @@ def clean_text(text):
     return text.strip()
 ```
 
-## 🎯 Next Steps
+## Next Steps
 
 1. **Model Development**: Train classification models on the cleaned dataset
 2. **Feature Engineering**: Extract linguistic features specific to each region
 3. **Performance Evaluation**: Test model accuracy across different regions
 4. **Deployment**: Create API for regional comment classification
 
-## ⚠️ Known Issues
+##  Known Issues
 
 - YouTube API quota limitations prevent large-scale data collection
 - Some video IDs become invalid over time
 - Regional classification may have biases based on content topics
 - Age-based classification attempts were incomplete
 
-## 📝 Notes
+## Notes
 
 - The project demonstrates comprehensive data collection and preprocessing
 - Multiple approaches tried for YouTube data collection
 - Reddit data collection was successful and complete
 - All datasets are properly labeled and cleaned for ML use
 
-## 🔐 API Keys
+## API Keys
 
 **Important**: API keys used in this notebook are examples and should be replaced with your own credentials:
 - Reddit API: Create at https://www.reddit.com/prefs/apps
